@@ -1,0 +1,26 @@
+# Large video files and datasets
+videos/
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Deep learning weights & caches
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Streamlit
+.streamlit/

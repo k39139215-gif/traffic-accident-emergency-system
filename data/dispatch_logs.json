@@ -1,0 +1,202 @@
+[
+  {
+    "dispatch_id": "DISP-1789233072",
+    "timestamp": "2026-09-12T22:41:12.575349",
+    "incident_headline": "EMERGENCY: Multi-Vehicle Impact Collision",
+    "severity_level": "LEVEL_2_SEVERE_COLLISION",
+    "camera_id": "CAM-NH48-042",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=28.3852,76.9921",
+    "voice_script": "Attention Emergency Dispatch. Automated Incident Alert from CCTV Monitoring System. Severity: LEVEL 2 SEVERE COLLISION. An incident of type COLLISION involving car, car has occurred at NH-48 Expressway, Milestone KM 42.5, Northbound (Towards Delhi). Target GPS coordinates are latitude 28.3852 and longitude 76.9921. Active dispatch orders: 1 unit of TRAUMA AMBULANCE from Apex Trauma & Multispecialty Hospital; 1 unit of POLICE PATROL from Highway Patrol Post - Sector 37. Please verify and confirm unit arrival on scene.",
+    "sms_text": "\ud83d\udea8 [HIGHWAY EMERGENCY SYSTEM ALERT] \ud83d\udea8\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nTime: 2026-09-12 22:41:12\nStatus: EMERGENCY: Multi-Vehicle Impact Collision\nCamera ID: CAM-NH48-042\nLocation: NH-48 Expressway, Milestone KM 42.5\nCarriageway: Northbound (Towards Delhi)\nVehicles: car, car\nFire Detected: NO\n-----------------------------------------\nDISPATCHED SERVICES:\n  1. [P0_CRITICAL] TRAUMA_AMBULANCE (1 units) -> Apex Trauma & Multispecialty Hospital (ETA: 2 mins)\n  2. [P1_URGENT] POLICE_PATROL (1 units) -> Highway Patrol Post - Sector 37 (ETA: 2 mins)\n-----------------------------------------\n\ud83d\udccd Live GPS Navigation Link:\nhttps://www.google.com/maps/search/?api=1&query=28.3852,76.9921\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+    "orders": [
+      {
+        "service": "TRAUMA_AMBULANCE",
+        "target_name": "Apex Trauma & Multispecialty Hospital",
+        "units_requested": 1,
+        "priority": "P0_CRITICAL",
+        "eta": "2 mins",
+        "instructions": "Impact collision detected. Immediate trauma assistance dispatched."
+      },
+      {
+        "service": "POLICE_PATROL",
+        "target_name": "Highway Patrol Post - Sector 37",
+        "units_requested": 1,
+        "priority": "P1_URGENT",
+        "eta": "2 mins",
+        "instructions": "PCR van dispatched for site inspection and incident recording."
+      }
+    ]
+  },
+  {
+    "dispatch_id": "DISP-1789234281",
+    "timestamp": "2026-09-12T23:01:21.708157",
+    "incident_headline": "EMERGENCY: Multi-Vehicle Impact Collision",
+    "severity_level": "LEVEL_2_SEVERE_COLLISION",
+    "camera_id": "CAM-NH48-042",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=28.3852,76.9921",
+    "voice_script": "Attention Emergency Dispatch. Automated Incident Alert from CCTV Monitoring System. Severity: LEVEL 2 SEVERE COLLISION. An incident of type COLLISION involving car has occurred at NH-48 Expressway, Milestone KM 42.5, Northbound (Towards Delhi). Target GPS coordinates are latitude 28.3852 and longitude 76.9921. Active dispatch orders: 1 unit of TRAUMA AMBULANCE from Apex Trauma & Multispecialty Hospital; 1 unit of POLICE PATROL from Highway Patrol Post - Sector 37. Please verify and confirm unit arrival on scene.",
+    "sms_text": "\ud83d\udea8 [HIGHWAY EMERGENCY SYSTEM ALERT] \ud83d\udea8\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nTime: 2026-09-12 23:01:21\nStatus: EMERGENCY: Multi-Vehicle Impact Collision\nCamera ID: CAM-NH48-042\nLocation: NH-48 Expressway, Milestone KM 42.5\nCarriageway: Northbound (Towards Delhi)\nVehicles: car\nFire Detected: NO\n-----------------------------------------\nDISPATCHED SERVICES:\n  1. [P0_CRITICAL] TRAUMA_AMBULANCE (1 units) -> Apex Trauma & Multispecialty Hospital (ETA: 2 mins)\n  2. [P1_URGENT] POLICE_PATROL (1 units) -> Highway Patrol Post - Sector 37 (ETA: 2 mins)\n-----------------------------------------\n\ud83d\udccd Live GPS Navigation Link:\nhttps://www.google.com/maps/search/?api=1&query=28.3852,76.9921\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+    "orders": [
+      {
+        "service": "TRAUMA_AMBULANCE",
+        "target_name": "Apex Trauma & Multispecialty Hospital",
+        "units_requested": 1,
+        "priority": "P0_CRITICAL",
+        "eta": "2 mins",
+        "instructions": "Impact collision detected. Immediate trauma assistance dispatched."
+      },
+      {
+        "service": "POLICE_PATROL",
+        "target_name": "Highway Patrol Post - Sector 37",
+        "units_requested": 1,
+        "priority": "P1_URGENT",
+        "eta": "2 mins",
+        "instructions": "PCR van dispatched for site inspection and incident recording."
+      }
+    ]
+  },
+  {
+    "dispatch_id": "DISP-1789234336",
+    "timestamp": "2026-09-12T23:02:16.283827",
+    "incident_headline": "EMERGENCY: Multi-Vehicle Impact Collision",
+    "severity_level": "LEVEL_2_SEVERE_COLLISION",
+    "camera_id": "CAM-NH48-042",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=28.3852,76.9921",
+    "voice_script": "Attention Emergency Dispatch. Automated Incident Alert from CCTV Monitoring System. Severity: LEVEL 2 SEVERE COLLISION. An incident of type COLLISION involving car has occurred at NH-48 Expressway, Milestone KM 42.5, Northbound (Towards Delhi). Target GPS coordinates are latitude 28.3852 and longitude 76.9921. Active dispatch orders: 1 unit of TRAUMA AMBULANCE from Apex Trauma & Multispecialty Hospital; 1 unit of POLICE PATROL from Highway Patrol Post - Sector 37. Please verify and confirm unit arrival on scene.",
+    "sms_text": "\ud83d\udea8 [HIGHWAY EMERGENCY SYSTEM ALERT] \ud83d\udea8\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nTime: 2026-09-12 23:02:16\nStatus: EMERGENCY: Multi-Vehicle Impact Collision\nCamera ID: CAM-NH48-042\nLocation: NH-48 Expressway, Milestone KM 42.5\nCarriageway: Northbound (Towards Delhi)\nVehicles: car\nFire Detected: NO\n-----------------------------------------\nDISPATCHED SERVICES:\n  1. [P0_CRITICAL] TRAUMA_AMBULANCE (1 units) -> Apex Trauma & Multispecialty Hospital (ETA: 2 mins)\n  2. [P1_URGENT] POLICE_PATROL (1 units) -> Highway Patrol Post - Sector 37 (ETA: 2 mins)\n-----------------------------------------\n\ud83d\udccd Live GPS Navigation Link:\nhttps://www.google.com/maps/search/?api=1&query=28.3852,76.9921\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+    "orders": [
+      {
+        "service": "TRAUMA_AMBULANCE",
+        "target_name": "Apex Trauma & Multispecialty Hospital",
+        "units_requested": 1,
+        "priority": "P0_CRITICAL",
+        "eta": "2 mins",
+        "instructions": "Impact collision detected. Immediate trauma assistance dispatched."
+      },
+      {
+        "service": "POLICE_PATROL",
+        "target_name": "Highway Patrol Post - Sector 37",
+        "units_requested": 1,
+        "priority": "P1_URGENT",
+        "eta": "2 mins",
+        "instructions": "PCR van dispatched for site inspection and incident recording."
+      }
+    ]
+  },
+  {
+    "dispatch_id": "DISP-1789305853",
+    "timestamp": "2026-09-13T18:54:13.108672",
+    "incident_headline": "EMERGENCY: Multi-Vehicle Impact Collision",
+    "severity_level": "LEVEL_2_SEVERE_COLLISION",
+    "camera_id": "CAM-NH48-042",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=28.3852,76.9921",
+    "voice_script": "Attention Emergency Dispatch. Automated Incident Alert from CCTV Monitoring System. Severity: LEVEL 2 SEVERE COLLISION. An incident of type COLLISION involving car, truck has occurred at NH-48 Expressway, Milestone KM 42.5, Northbound (Towards Delhi). Target GPS coordinates are latitude 28.3852 and longitude 76.9921. Active dispatch orders: 1 unit of TRAUMA AMBULANCE from Apex Trauma & Multispecialty Hospital; 1 unit of POLICE PATROL from Highway Patrol Post - Sector 37. Please verify and confirm unit arrival on scene.",
+    "sms_text": "\ud83d\udea8 [HIGHWAY EMERGENCY SYSTEM ALERT] \ud83d\udea8\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nTime: 2026-09-13 18:54:13\nStatus: EMERGENCY: Multi-Vehicle Impact Collision\nCamera ID: CAM-NH48-042\nLocation: NH-48 Expressway, Milestone KM 42.5\nCarriageway: Northbound (Towards Delhi)\nVehicles: car, truck\nFire Detected: NO\n-----------------------------------------\nDISPATCHED SERVICES:\n  1. [P0_CRITICAL] TRAUMA_AMBULANCE (1 units) -> Apex Trauma & Multispecialty Hospital (ETA: 2 mins)\n  2. [P1_URGENT] POLICE_PATROL (1 units) -> Highway Patrol Post - Sector 37 (ETA: 2 mins)\n-----------------------------------------\n\ud83d\udccd Live GPS Navigation Link:\nhttps://www.google.com/maps/search/?api=1&query=28.3852,76.9921\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+    "orders": [
+      {
+        "service": "TRAUMA_AMBULANCE",
+        "target_name": "Apex Trauma & Multispecialty Hospital",
+        "units_requested": 1,
+        "priority": "P0_CRITICAL",
+        "eta": "2 mins",
+        "instructions": "Impact collision detected. Immediate trauma assistance dispatched."
+      },
+      {
+        "service": "POLICE_PATROL",
+        "target_name": "Highway Patrol Post - Sector 37",
+        "units_requested": 1,
+        "priority": "P1_URGENT",
+        "eta": "2 mins",
+        "instructions": "PCR van dispatched for site inspection and incident recording."
+      }
+    ]
+  },
+  {
+    "dispatch_id": "DISP-1789305935",
+    "timestamp": "2026-09-13T18:55:35.116648",
+    "incident_headline": "CRITICAL: Mass Casualty Bus Incident Detected",
+    "severity_level": "LEVEL_1_MASS_CASUALTY_INCIDENT",
+    "camera_id": "CAM-NH48-042",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=28.3852,76.9921",
+    "voice_script": "Attention Emergency Dispatch. Automated Incident Alert from CCTV Monitoring System. Severity: LEVEL 1 MASS CASUALTY INCIDENT. An incident of type COLLISION involving car, bus has occurred at NH-48 Expressway, Milestone KM 42.5, Northbound (Towards Delhi). Target GPS coordinates are latitude 28.3852 and longitude 76.9921. Active dispatch orders: 4 unit of AMBULANCE FLEET from Apex Trauma & Multispecialty Hospital; 2 unit of FIRE RESCUE CUTTER from Central Fire & Rescue Substation; 2 unit of HIGHWAY POLICE from Highway Patrol Post - Sector 37; 1 unit of HEAVY CRANE from NHAI Quick Recovery & Heavy Crane Depot. Please verify and confirm unit arrival on scene.",
+    "sms_text": "\ud83d\udea8 [HIGHWAY EMERGENCY SYSTEM ALERT] \ud83d\udea8\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nTime: 2026-09-13 18:55:35\nStatus: CRITICAL: Mass Casualty Bus Incident Detected\nCamera ID: CAM-NH48-042\nLocation: NH-48 Expressway, Milestone KM 42.5\nCarriageway: Northbound (Towards Delhi)\nVehicles: car, bus\nFire Detected: NO\n-----------------------------------------\nDISPATCHED SERVICES:\n  1. [P0_CRITICAL] AMBULANCE_FLEET (4 units) -> Apex Trauma & Multispecialty Hospital (ETA: 2 mins)\n  2. [P0_CRITICAL] FIRE_RESCUE_CUTTER (2 units) -> Central Fire & Rescue Substation (ETA: 3 mins)\n  3. [P1_URGENT] HIGHWAY_POLICE (2 units) -> Highway Patrol Post - Sector 37 (ETA: 2 mins)\n  4. [P2_CLEARANCE] HEAVY_CRANE (1 units) -> NHAI Quick Recovery & Heavy Crane Depot (ETA: 2 mins)\n-----------------------------------------\n\ud83d\udccd Live GPS Navigation Link:\nhttps://www.google.com/maps/search/?api=1&query=28.3852,76.9921\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+    "orders": [
+      {
+        "service": "AMBULANCE_FLEET",
+        "target_name": "Apex Trauma & Multispecialty Hospital",
+        "units_requested": 4,
+        "priority": "P0_CRITICAL",
+        "eta": "2 mins",
+        "instructions": "Mass Casualty Protocol active. Mobilize 4 BLS/ALS units. Alert ER Trauma Ward."
+      },
+      {
+        "service": "FIRE_RESCUE_CUTTER",
+        "target_name": "Central Fire & Rescue Substation",
+        "units_requested": 2,
+        "priority": "P0_CRITICAL",
+        "eta": "3 mins",
+        "instructions": "Bus structural entrapment suspected. Bring heavy hydraulic jaws of life and spreaders."
+      },
+      {
+        "service": "HIGHWAY_POLICE",
+        "target_name": "Highway Patrol Post - Sector 37",
+        "units_requested": 2,
+        "priority": "P1_URGENT",
+        "eta": "2 mins",
+        "instructions": "Establish Green Corridor for inbound ambulances. Divert expressway traffic."
+      },
+      {
+        "service": "HEAVY_CRANE",
+        "target_name": "NHAI Quick Recovery & Heavy Crane Depot",
+        "units_requested": 1,
+        "priority": "P2_CLEARANCE",
+        "eta": "2 mins",
+        "instructions": "Heavy bus recovery crane dispatched for lane clearance."
+      }
+    ]
+  },
+  {
+    "dispatch_id": "DISP-1789305980",
+    "timestamp": "2026-09-13T18:56:20.742952",
+    "incident_headline": "CRITICAL: Mass Casualty Bus Incident Detected",
+    "severity_level": "LEVEL_1_MASS_CASUALTY_INCIDENT",
+    "camera_id": "CAM-NH48-042",
+    "maps_link": "https://www.google.com/maps/search/?api=1&query=28.3852,76.9921",
+    "voice_script": "Attention Emergency Dispatch. Automated Incident Alert from CCTV Monitoring System. Severity: LEVEL 1 MASS CASUALTY INCIDENT. An incident of type COLLISION involving car, truck, bus has occurred at NH-48 Expressway, Milestone KM 42.5, Northbound (Towards Delhi). Target GPS coordinates are latitude 28.3852 and longitude 76.9921. Active dispatch orders: 4 unit of AMBULANCE FLEET from Apex Trauma & Multispecialty Hospital; 2 unit of FIRE RESCUE CUTTER from Central Fire & Rescue Substation; 2 unit of HIGHWAY POLICE from Highway Patrol Post - Sector 37; 1 unit of HEAVY CRANE from NHAI Quick Recovery & Heavy Crane Depot. Please verify and confirm unit arrival on scene.",
+    "sms_text": "\ud83d\udea8 [HIGHWAY EMERGENCY SYSTEM ALERT] \ud83d\udea8\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nTime: 2026-09-13 18:56:20\nStatus: CRITICAL: Mass Casualty Bus Incident Detected\nCamera ID: CAM-NH48-042\nLocation: NH-48 Expressway, Milestone KM 42.5\nCarriageway: Northbound (Towards Delhi)\nVehicles: car, truck, bus\nFire Detected: NO\n-----------------------------------------\nDISPATCHED SERVICES:\n  1. [P0_CRITICAL] AMBULANCE_FLEET (4 units) -> Apex Trauma & Multispecialty Hospital (ETA: 2 mins)\n  2. [P0_CRITICAL] FIRE_RESCUE_CUTTER (2 units) -> Central Fire & Rescue Substation (ETA: 3 mins)\n  3. [P1_URGENT] HIGHWAY_POLICE (2 units) -> Highway Patrol Post - Sector 37 (ETA: 2 mins)\n  4. [P2_CLEARANCE] HEAVY_CRANE (1 units) -> NHAI Quick Recovery & Heavy Crane Depot (ETA: 2 mins)\n-----------------------------------------\n\ud83d\udccd Live GPS Navigation Link:\nhttps://www.google.com/maps/search/?api=1&query=28.3852,76.9921\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+    "orders": [
+      {
+        "service": "AMBULANCE_FLEET",
+        "target_name": "Apex Trauma & Multispecialty Hospital",
+        "units_requested": 4,
+        "priority": "P0_CRITICAL",
+        "eta": "2 mins",
+        "instructions": "Mass Casualty Protocol active. Mobilize 4 BLS/ALS units. Alert ER Trauma Ward."
+      },
+      {
+        "service": "FIRE_RESCUE_CUTTER",
+        "target_name": "Central Fire & Rescue Substation",
+        "units_requested": 2,
+        "priority": "P0_CRITICAL",
+        "eta": "3 mins",
+        "instructions": "Bus structural entrapment suspected. Bring heavy hydraulic jaws of life and spreaders."
+      },
+      {
+        "service": "HIGHWAY_POLICE",
+        "target_name": "Highway Patrol Post - Sector 37",
+        "units_requested": 2,
+        "priority": "P1_URGENT",
+        "eta": "2 mins",
+        "instructions": "Establish Green Corridor for inbound ambulances. Divert expressway traffic."
+      },
+      {
+        "service": "HEAVY_CRANE",
+        "target_name": "NHAI Quick Recovery & Heavy Crane Depot",
+        "units_requested": 1,
+        "priority": "P2_CLEARANCE",
+        "eta": "2 mins",
+        "instructions": "Heavy bus recovery crane dispatched for lane clearance."
+      }
+    ]
+  }
+]

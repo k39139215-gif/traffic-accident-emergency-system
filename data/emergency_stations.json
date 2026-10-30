@@ -1,0 +1,129 @@
+{
+  "cctv_cameras": [
+    {
+      "camera_id": "CAM-NH48-042",
+      "location_name": "NH-48 Expressway, Milestone KM 42.5",
+      "latitude": 28.3852,
+      "longitude": 76.9921,
+      "carriageway": "Northbound (Towards Delhi)",
+      "speed_limit_kmh": 100
+    },
+    {
+      "camera_id": "CAM-NH48-058",
+      "location_name": "NH-48 Rajiv Chowk Flyover Junction",
+      "latitude": 28.4595,
+      "longitude": 77.0266,
+      "carriageway": "Southbound (Towards Jaipur)",
+      "speed_limit_kmh": 80
+    },
+    {
+      "camera_id": "CAM-EWAY-112",
+      "location_name": "Yamuna Expressway Toll Plaza Sector 18",
+      "latitude": 28.4744,
+      "longitude": 77.5040,
+      "carriageway": "Dual Carriage (Expressway)",
+      "speed_limit_kmh": 120
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "HOSP-01",
+      "name": "Apex Trauma & Multispecialty Hospital",
+      "latitude": 28.3980,
+      "longitude": 77.0050,
+      "phone": "+91-11-2659-8700",
+      "type": "Level-1 Trauma Center",
+      "ambulances_available": 6,
+      "icu_beds_free": 14
+    },
+    {
+      "id": "HOSP-02",
+      "name": "City Civil Hospital & Emergency Wing",
+      "latitude": 28.4520,
+      "longitude": 77.0310,
+      "phone": "+91-124-232-1100",
+      "type": "District Government Hospital",
+      "ambulances_available": 4,
+      "icu_beds_free": 8
+    },
+    {
+      "id": "HOSP-03",
+      "name": "Metro Life Hospital",
+      "latitude": 28.4810,
+      "longitude": 77.5120,
+      "phone": "+91-120-456-2200",
+      "type": "Super Specialty",
+      "ambulances_available": 3,
+      "icu_beds_free": 5
+    }
+  ],
+  "police_stations": [
+    {
+      "id": "POL-01",
+      "name": "Highway Patrol Post - Sector 37",
+      "latitude": 28.3910,
+      "longitude": 76.9980,
+      "phone": "+91-11-2301-5500",
+      "pcr_units_available": 3,
+      "has_highway_interceptors": true
+    },
+    {
+      "id": "POL-02",
+      "name": "Cyber Park Police Station",
+      "latitude": 28.4550,
+      "longitude": 77.0290,
+      "phone": "+91-124-230-100",
+      "pcr_units_available": 2,
+      "has_highway_interceptors": false
+    },
+    {
+      "id": "POL-03",
+      "name": "Yamuna Expressway Traffic Station",
+      "latitude": 28.4710,
+      "longitude": 77.5010,
+      "phone": "+91-120-230-999",
+      "pcr_units_available": 4,
+      "has_highway_interceptors": true
+    }
+  ],
+  "fire_stations": [
+    {
+      "id": "FIRE-01",
+      "name": "Central Fire & Rescue Substation",
+      "latitude": 28.4020,
+      "longitude": 77.0120,
+      "phone": "+91-11-2341-2222",
+      "hydraulic_cutters_available": true,
+      "fire_tenders_available": 4
+    },
+    {
+      "id": "FIRE-02",
+      "name": "Sector 29 Fire & Emergency HQ",
+      "latitude": 28.4680,
+      "longitude": 77.0500,
+      "phone": "+91-124-238-8101",
+      "hydraulic_cutters_available": true,
+      "fire_tenders_available": 6
+    }
+  ],
+  "towing_crane_depots": [
+    {
+      "id": "TOW-01",
+      "name": "NHAI Quick Recovery & Heavy Crane Depot",
+      "latitude": 28.3890,
+      "longitude": 76.9950,
+      "phone": "+91-1800-11-9900",
+      "heavy_hydraulic_crane": true,
+      "flatbed_towing_trucks": 4
+    },
+    {
+      "id": "TOW-02",
+      "name": "Expressway Clearance Yard",
+      "latitude": 28.4730,
+      "longitude": 77.5070,
+      "phone": "+91-1800-22-8800",
+      "heavy_hydraulic_crane": true,
+      "flatbed_towing_trucks": 3
+    }
+  ]
+}
